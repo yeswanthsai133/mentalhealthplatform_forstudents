@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Therapy - Mental Health Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Mental Health Hub</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="book-therapy.html" class="active">Book Therapy</a></li>
+            <li><a href="forum.html">Forum</a></li>
+            <li><a href="login.html">Login</a></li>
+             <li><a href="sign.html">Sign-in</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h1>Book a Therapy Session</h1>
+    <p>This is a demo form, data will not really be saved.</p>
+</section>
+<section class="form-section">
+  <form class="booking-form" id="therapy-form">
+    <label>Your Name</label>
+    <input type="text" id="therapy-name" placeholder="Enter your full name">
+    <span id="therapy-name-error" class="error-message"></span>
+
+    <label>Email</label>
+    <input type="email" id="therapy-email" placeholder="Enter your email">
+    <span id="therapy-email-error" class="error-message"></span>
+
+    <label>Year / Branch</label>
+    <input type="text" placeholder="E.g. 1st year CSE">
+
+    <label>Select Counselor</label>
+    <select>
+      <option>-- choose --</option>
+      <option>Dr. Anjali (Mon, Wed)</option>
+      <option>Mr. Rakesh (Tue, Thu)</option>
+      <option>College Counselor</option>
+    </select>
+
+    <label>Preferred Date</label>
+    <input type="date" id="therapy-date">
+    <span id="therapy-date-error" class="error-message"></span>
+
+    <label>Short Message</label>
+    <textarea rows="4" placeholder="Write what you are feeling (optional)"></textarea>
+
+    <button type="submit">Book Session</button>
+  </form>
+</section>
+<footer>
+    <p>FEDF‑PS49 Mental Health Support Platform</p>
+</footer>
+
+</body>
+</html>
